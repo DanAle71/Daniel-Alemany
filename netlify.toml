@@ -1,0 +1,5 @@
+# Plain static HTML/CSS site — no framework, package manager, or build step.
+# The site's files live in the PRE-ENTREGA folder, so publish it directly.
+[build]
+  publish = "PRE-ENTREGA"
+  command = ""
